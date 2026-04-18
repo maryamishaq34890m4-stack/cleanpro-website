@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CleanPro Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--primary:#2ecc71;
+--light:#f4f7f6;
+--text:#444;
+}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:var(--light);
+color:var(--text);
+}
+
+/* ANIMATION */
+.fade{
+opacity:0;
+transform:translateY(25px);
+transition:all .7s ease;
+}
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* NAV */
+.nav{
+position:sticky;
+top:0;
+background:#fff;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 50px;
+box-shadow:0 3px 12px rgba(0,0,0,0.08);
+z-index:1000;
+}
+
+.nav h2{
+color:var(--primary);
+margin:0;
+}
+
+/* BUTTON */
+.btn{
+background:var(--primary);
+color:#fff;
+padding:10px 20px;
+border-radius:6px;
+text-decoration:none;
+border:none;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* HERO */
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1581578731548-c64695cc6952');
+background-size:cover;
+background-position:center;
+color:#fff;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+/* SECTIONS (FIXED SPACING) */
+.section{
+padding:50px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:28px;
+margin-bottom:25px;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:#fff;
+padding:22px;
+border-radius:10px;
+box-shadow:0 5px 18px rgba(0,0,0,0.08);
+cursor:pointer;
+transition:.3s;
+text-align:left;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+/* FORM */
+.form-box{
+max-width:520px;
+margin:auto;
+background:#fff;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 18px rgba(0,0,0,0.08);
+text-align:left;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:6px;
+font-family:'Poppins';
+}
+
+/* ⭐ CTA FIX (NO GAP ISSUE) */
+.cta-clean{
+background:#fff;
+color:#222;
+text-align:center;
+padding:70px 20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.06);
+border-radius:12px;
+max-width:900px;
+margin:0 auto;
+}
+
+.cta-clean h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.cta-clean p{
+color:#666;
+margin-bottom:20px;
+}
+
+/* BUTTON */
+.call-btn{
+background:var(--primary);
+color:#fff;
+padding:12px 26px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+display:inline-block;
+}
+
+.call-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(46,204,113,0.25);
+}
+
+/* ⭐ TRUST SECTION (FIX EMPTY SPACE) */
+.trust{
+margin-top:40px;
+}
+
+.trust .card h3{
+margin-bottom:5px;
+}
+
+/* FOOTER */
+.footer{
+background:#0f0f0f;
+color:#888;
+text-align:center;
+padding:25px;
+font-size:14px;
+margin-top:40px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:14px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+animation:pulse 1.8s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav fade">
+<h2>CleanPro</h2>
+<a href="https://wa.me/923405647655" class="btn">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="hero fade">
+<h1>Professional Cleaning Services</h1>
+<p>Reliable • Affordable • Trusted</p>
+<br>
+<a href="#book" class="btn">Book Now</a>
+</div>
+
+<!-- SERVICES -->
+<div class="section fade">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🏠 Home Cleaning</h3>
+<p>Full house cleaning service</p>
+</div>
+
+<div class="card">
+<h3>🏢 Office Cleaning</h3>
+<p>Professional office cleaning</p>
+</div>
+
+<div class="card">
+<h3>🧼 Deep Cleaning</h3>
+<p>Deep stain removal service</p>
+</div>
+
+<div class="card">
+<h3>🛋 Carpet Cleaning</h3>
+<p>Sofa & carpet cleaning</p>
+</div>
+
+</div>
+</div>
+
+<!-- BOOK -->
+<div class="section fade" id="book">
+<h2>Book Now</h2>
+
+<div class="form-box">
+
+<input type="text" id="name" placeholder="Full Name">
+<input type="tel" id="phone" placeholder="Phone Number">
+
+<select id="service">
+<option value="">Select Service</option>
+<option>Home Cleaning</option>
+<option>Office Cleaning</option>
+<option>Deep Cleaning</option>
+<option>Carpet Cleaning</option>
+</select>
+
+<textarea id="msg" placeholder="Address / Details"></textarea>
+
+<button class="btn" onclick="bookService()">Submit Booking</button>
+
+</div>
+</div>
+
+<!-- ⭐ CTA -->
+<div class="cta-clean fade">
+<h2>Call Now & Get 20% OFF</h2>
+<p>Fast response • Professional service • Affordable rates</p>
+<a href="tel:+923405647655" class="call-btn">📞 Call Now</a>
+</div>
+
+<!-- ⭐ TRUST SECTION (FIX EMPTY SPACE) -->
+<div class="section fade trust">
+<h2>Why Choose Us?</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>✔ Trusted Staff</h3>
+<p>Verified professionals</p>
+</div>
+
+<div class="card">
+<h3>✔ Fast Service</h3>
+<p>Quick response time</p>
+</div>
+
+<div class="card">
+<h3>✔ Affordable</h3>
+<p>Best market prices</p>
+</div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer fade">
+© 2026 CleanPro Services
+</div>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/923405647655">💬</a>
+
+<script>
+function bookService(){
+let name=document.getElementById("name").value.trim();
+let phone=document.getElementById("phone").value.trim();
+let service=document.getElementById("service").value;
+let msg=document.getElementById("msg").value.trim();
+
+if(name=="" || phone=="" || service==""){
+alert("Please fill required fields");
+return;
+}
+
+let text=
+"Booking Request:%0A"+
+"Name: "+name+"%0A"+
+"Phone: "+phone+"%0A"+
+"Service: "+service+"%0A"+
+"Address: "+msg;
+
+window.open("https://wa.me/923405647655?text="+text,"_blank");
+alert("Booking sent successfully!");
+}
+
+/* SCROLL */
+const items=document.querySelectorAll(".fade");
+function reveal(){
+items.forEach(el=>{
+if(el.getBoundingClientRect().top < window.innerHeight-80){
+el.classList.add("show");
+}
+});
+}
+window.addEventListener("scroll",reveal);
+reveal();
+</script>
+
+</body>
+</html>
